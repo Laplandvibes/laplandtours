@@ -304,9 +304,9 @@ const FAQS_FR: Faq[] = [
   },
   {
     q: 'Quelles activités sont proposées ?',
-    a: 'Les activités phares sont les safaris husky, les sorties en motoneige, les balades en traîneau à rennes, la chasse aux aurores, le ski, la pêche blanche et la visite du Village du Père Noël.',
+    a: 'Les activités phares sont les safaris en traîneau de huskies, les sorties en motoneige, les balades en traîneau à rennes, la chasse aux aurores, le ski, la pêche blanche et la visite du Village du Père Noël.',
     aHtml:
-      'Les activités phares sont les <a href="https://laplandhuskysafaris.com" target="_blank" rel="noopener" class="text-vibe-pink hover:underline">safaris husky</a>, les <a href="https://laplandsnowmobile.com" target="_blank" rel="noopener" class="text-vibe-pink hover:underline">sorties en motoneige</a>, les balades en traîneau à rennes, la chasse aux aurores, le <a href="https://laplandskiresorts.com" target="_blank" rel="noopener" class="text-vibe-pink hover:underline">ski</a>, la pêche blanche et la visite du Village du Père Noël.',
+      'Les activités phares sont les <a href="https://laplandhuskysafaris.com" target="_blank" rel="noopener" class="text-vibe-pink hover:underline">safaris en traîneau de huskies</a>, les <a href="https://laplandsnowmobile.com" target="_blank" rel="noopener" class="text-vibe-pink hover:underline">sorties en motoneige</a>, les balades en traîneau à rennes, la chasse aux aurores, le <a href="https://laplandskiresorts.com" target="_blank" rel="noopener" class="text-vibe-pink hover:underline">ski</a>, la pêche blanche et la visite du Village du Père Noël.',
   },
   {
     q: 'Un visa est-il nécessaire pour la Finlande ?',

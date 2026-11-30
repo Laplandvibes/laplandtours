@@ -65,7 +65,7 @@ const cards: ActivityCard[] = [
       de: { title: 'Husky-Safari', body: 'Lenken Sie Ihr eigenes Gespann durch den gefrorenen Wald oder fahren Sie als Gast mit. Halbtags ab Rovaniemi.', meta: 'Rovaniemi · Nov–Apr · 2–4 Std.' },
       ja: { title: 'ハスキーサファリ', body: '凍った森を自分の犬ぞりで走るか、ゲストとして同乗。ロヴァニエミ発の半日ツアー。', meta: 'ロヴァニエミ · 11〜4月 · 2〜4時間' },
       ko: { title: '허스키 사파리', body: '얼어붙은 숲을 직접 썰매를 몰며 달리거나 동승자로 즐기세요. 로바니에미 출발 반나절.', meta: '로바니에미 · 11~4월 · 2~4시간' },
-      fr: { title: 'Safari husky', body: 'Conduisez votre attelage à travers la forêt gelée, ou montez en passager. Demi-journée au départ de Rovaniemi.', meta: 'Rovaniemi · nov.–avr. · 2–4 h' },
+      fr: { title: 'Safari en huskies', body: 'Conduisez votre attelage à travers la forêt gelée, ou montez en passager. Demi-journée au départ de Rovaniemi.', meta: 'Rovaniemi · nov.–avr. · 2–4 h' },
       it: { title: 'Safari husky', body: 'Guidi la sua muta attraverso la foresta ghiacciata, o sieda come passeggero. Mezza giornata da Rovaniemi.', meta: 'Rovaniemi · nov–apr · 2–4 h' },
       nl: { title: 'Husky-safari', body: 'Bestuur uw eigen team door het bevroren bos, of rijd mee als passagier. Halve dag vanaf Rovaniemi.', meta: 'Rovaniemi · nov–apr · 2–4 u' },
       sv: { title: 'Huskysafari', body: 'Kör ditt eget spann genom frusen skog, eller åk med som passagerare. Halvdag från Rovaniemi.', meta: 'Rovaniemi · nov–apr · 2–4 h' },
