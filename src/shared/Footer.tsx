@@ -66,18 +66,18 @@ export type TurnstileGroup = 'a' | 'b' | 'c';
 export type TurnstileAction = 'contact' | 'partner' | 'tour';
 const TURNSTILE_SITES: Record<TurnstileGroup, { sitekey: string; hosts: string[] }> = {
   a: {
-    sitekey: 'TURNSTILE_SITEKEY_A',
+    sitekey: '0x4AAAAAAGbDxqFLDIAIIppA',
     hosts: ['laplandvibes.com', 'lapland.blog', 'laplandactivities.fi', 'laplandbars.com', 'laplandcarrental.com',
       'laplandchristmas.com', 'laplanddeals.com', 'laplanddining.com', 'laplandfood.com', 'laplandgifts.com'],
   },
   b: {
-    sitekey: 'TURNSTILE_SITEKEY_B',
+    sitekey: '0x4AAAAAAGbDxximia_S_2fF',
     hosts: ['laplandhoteldeals.com', 'laplandhuskysafaris.com', 'laplandkids.com', 'laplandluxuryvillas.com',
       'laplandnature.com', 'laplandnightlife.com', 'laplandskiresorts.com', 'laplandsnowmobile.com',
       'laplandstays.com', 'laplandstore.fi'],
   },
   c: {
-    sitekey: 'TURNSTILE_SITEKEY_C',
+    sitekey: '0x4AAAAAAGbDyMqTaiYT85VV',
     hosts: ['laplandtours.online', 'laplandtransport.com', 'laplandvisit.com', 'laplandweddings.fi',
       'laplandwellness.com', 'laplandwork.com', 'stayinlapland.com', 'laplandflights.fi'],
   },
