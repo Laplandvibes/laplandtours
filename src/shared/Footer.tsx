@@ -1205,24 +1205,24 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
  * piirretään vain ilmoitusjakson ajan (päättyy Suomen aikaa) ja poistuu sen jälkeen itsestään.
  * Uusi päivitys: vaihda date, until ja teksti, älä lisää toista riviä.
  */
-const POLICY_NOTICE = { date: '2026-10-08T12:00:00Z', until: Date.parse('2026-10-23T00:00:00+03:00') };
+const POLICY_NOTICE = { date: '2026-12-01T12:00:00Z', until: Date.parse('2026-12-16T00:00:00+02:00') };
 const POLICY_NOTICE_LOCALE: Record<string, string> = {
   en: 'en-GB', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES', 'pt-BR': 'pt-BR', 'zh-CN': 'zh-CN',
   ko: 'ko-KR', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', sv: 'sv-SE',
 };
 const POLICY_NOTICE_TEXT: Record<string, string> = {
-  en: 'Updated {{date}}: our partners’ scripts now load only after you accept cookies, and you can change your choice on the cookie policy page.',
-  fi: 'Päivitetty {{date}}: kumppaniemme skriptit latautuvat nyt vasta, kun hyväksyt evästeet, ja voit muuttaa valintaasi evästekäytännön sivulla.',
-  de: 'Aktualisiert am {{date}}: Die Skripte unserer Partner werden jetzt erst geladen, wenn Sie Cookies akzeptieren, und Sie können Ihre Wahl auf der Seite der Cookie-Richtlinie ändern.',
-  ja: '{{date}}更新：パートナーのスクリプトは、クッキーに同意した後にのみ読み込まれるようになりました。選択はクッキーポリシーのページで変更できます。',
-  es: 'Actualizado el {{date}}: los scripts de nuestros socios ahora solo se cargan cuando acepta las cookies, y puede cambiar su elección en la página de la política de cookies.',
-  'pt-BR': 'Atualizado em {{date}}: os scripts dos nossos parceiros agora só carregam depois que você aceita os cookies, e você pode mudar sua escolha na página da política de cookies.',
-  'zh-CN': '{{date}}更新：合作伙伴的脚本现在只会在您接受 Cookie 后加载，您可以在 Cookie 政策页面更改选择。',
-  ko: '{{date}} 업데이트: 파트너 스크립트는 이제 쿠키에 동의하신 후에만 로드되며, 쿠키 정책 페이지에서 선택을 변경하실 수 있습니다.',
-  fr: 'Mis à jour le {{date}} : les scripts de nos partenaires ne se chargent désormais qu’après votre acceptation des cookies, et vous pouvez modifier votre choix sur la page de la politique des cookies.',
-  it: 'Aggiornato il {{date}}: gli script dei nostri partner ora si caricano solo dopo che ha accettato i cookie, e può modificare la Sua scelta nella pagina dell’informativa sui cookie.',
-  nl: 'Bijgewerkt op {{date}}: de scripts van onze partners laden nu pas nadat u cookies accepteert, en u kunt uw keuze wijzigen op de pagina van het cookiebeleid.',
-  sv: 'Uppdaterad {{date}}: våra partners skript laddas nu först när du godkänner cookies, och du kan ändra ditt val på sidan om cookiepolicyn.',
+  en: 'Updated {{date}}: our contact forms now check with Cloudflare Turnstile that a message is sent by a person.',
+  fi: 'Päivitetty {{date}}: yhteydenottolomakkeemme tarkistavat nyt Cloudflare Turnstilella, että viestin lähettää ihminen.',
+  de: 'Aktualisiert am {{date}}: Unsere Kontaktformulare prüfen jetzt mit Cloudflare Turnstile, ob eine Nachricht von einem Menschen stammt.',
+  ja: '{{date}}更新：お問い合わせフォームで、送信者が人であることを Cloudflare Turnstile で確認するようになりました。',
+  es: 'Actualizado el {{date}}: nuestros formularios de contacto comprueban ahora con Cloudflare Turnstile que el mensaje lo envía una persona.',
+  'pt-BR': 'Atualizado em {{date}}: nossos formulários de contato agora verificam com o Cloudflare Turnstile se a mensagem é enviada por uma pessoa.',
+  'zh-CN': '{{date}}更新：我们的联系表单现在会通过 Cloudflare Turnstile 确认留言由真人发送。',
+  ko: '{{date}} 업데이트: 이제 문의 양식에서 Cloudflare Turnstile로 메시지를 보내는 분이 사람인지 확인합니다.',
+  fr: 'Mis à jour le {{date}} : nos formulaires de contact vérifient désormais avec Cloudflare Turnstile que le message est envoyé par une personne.',
+  it: 'Aggiornato il {{date}}: i nostri moduli di contatto ora verificano con Cloudflare Turnstile che il messaggio sia inviato da una persona.',
+  nl: 'Bijgewerkt op {{date}}: onze contactformulieren controleren nu met Cloudflare Turnstile of een bericht door een persoon wordt verstuurd.',
+  sv: 'Uppdaterad {{date}}: våra kontaktformulär kontrollerar nu med Cloudflare Turnstile att meddelandet skickas av en människa.',
 };
 function policyNoticeText(lang: string): string | null {
   if (Date.now() >= POLICY_NOTICE.until) return null;
