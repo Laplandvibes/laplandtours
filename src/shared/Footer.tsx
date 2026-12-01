@@ -198,18 +198,18 @@ export function useTurnstile(action: TurnstileAction) {
 
 /** Teksti, kun tarkistus ei mennyt läpi. Sähköpostilinkki täyttää aiheen ja viestin valmiiksi, jottei kirjoitettu teksti katoa. */
 export const TURNSTILE_FALLBACK_COPY: Record<string, string> = {
-  en: "We couldn't confirm that the message is sent by a person. An ad blocker or strict privacy settings can block this check. You can email us instead:",
-  fi: 'Emme pystyneet varmistamaan, että viestin lähettää ihminen. Mainosten esto tai tiukat tietosuoja-asetukset voivat estää tarkistuksen. Voit lähettää viestisi myös sähköpostilla:',
+  en: "We couldn't confirm that this message comes from a person. An ad blocker or strict privacy settings can block this check. You can email us instead:",
+  fi: 'Emme pystyneet varmistamaan, että viestin lähettää ihminen. Mainostenestäjä tai tiukat tietosuoja-asetukset voivat estää tarkistuksen. Voit lähettää viestisi myös sähköpostilla:',
   de: 'Wir konnten nicht bestätigen, dass die Nachricht von einem Menschen stammt. Ein Werbeblocker oder strenge Datenschutzeinstellungen können diese Prüfung verhindern. Sie können uns auch per E-Mail schreiben:',
   ja: '送信者が人であることを確認できませんでした。広告ブロッカーや厳しいプライバシー設定によって確認が妨げられることがあります。メールでもお問い合わせいただけます：',
-  es: 'No hemos podido confirmar que el mensaje lo envía una persona. Un bloqueador de anuncios o una configuración de privacidad estricta pueden impedir esta comprobación. También puede escribirnos por correo electrónico:',
+  es: 'No hemos podido confirmar que el mensaje lo envíe una persona. Un bloqueador de anuncios o una configuración de privacidad estricta pueden impedir esta comprobación. También puede escribirnos por correo electrónico:',
   'pt-BR': 'Não conseguimos confirmar que a mensagem foi enviada por uma pessoa. Um bloqueador de anúncios ou configurações de privacidade rígidas podem impedir essa verificação. Você também pode nos escrever por e-mail:',
-  'zh-CN': '我们无法确认这条留言由真人发送。广告拦截插件或严格的隐私设置可能会阻止验证。您也可以发邮件给我们：',
-  ko: '메시지를 보낸 분이 사람인지 확인하지 못했습니다. 광고 차단기나 엄격한 개인정보 보호 설정 때문에 확인이 막힐 수 있습니다. 이메일로도 문의하실 수 있습니다:',
-  fr: 'Nous n’avons pas pu vérifier que le message est envoyé par une personne. Un bloqueur de publicités ou des réglages de confidentialité stricts peuvent empêcher cette vérification. Vous pouvez aussi nous écrire par e-mail :',
-  it: 'Non siamo riusciti a verificare che il messaggio sia inviato da una persona. Un blocco degli annunci o impostazioni di privacy restrittive possono impedire questo controllo. Può scriverci anche via e-mail:',
-  nl: 'We konden niet bevestigen dat het bericht door een persoon is verstuurd. Een adblocker of strenge privacy-instellingen kunnen deze controle tegenhouden. U kunt ons ook mailen:',
-  sv: 'Vi kunde inte bekräfta att meddelandet skickas av en människa. En annonsblockerare eller strikta integritetsinställningar kan stoppa kontrollen. Du kan också mejla oss:',
+  'zh-CN': '我们无法确认这条留言是否由真人发送。广告拦截插件或严格的隐私设置可能会阻止验证。您也可以发邮件给我们：',
+  ko: '메시지를 사람이 보냈는지 확인하지 못했습니다. 광고 차단기나 엄격한 개인정보 보호 설정 때문에 확인이 차단될 수 있습니다. 이메일로도 문의하실 수 있습니다:',
+  fr: 'Nous n’avons pas pu vérifier que ce message provient bien d’une personne. Un bloqueur de publicités ou des réglages de confidentialité stricts peuvent empêcher cette vérification. Vous pouvez aussi nous écrire par e-mail :',
+  it: 'Non siamo riusciti a verificare che il messaggio provenga da una persona. Un ad blocker o impostazioni di privacy restrittive possono impedire questo controllo. Può scriverci anche via e-mail:',
+  nl: 'We konden niet bevestigen dat het bericht van een persoon afkomstig is. Een adblocker of strenge privacy-instellingen kunnen deze controle blokkeren. U kunt ons ook mailen:',
+  sv: 'Vi kunde inte bekräfta att meddelandet kommer från en människa. En annonsblockerare eller strikta integritetsinställningar kan stoppa kontrollen. Du kan också mejla oss:',
 };
 
 /** Lomakkeen ilmoitus tarkistuksen epäonnistumisesta. `tone`: vaalea lomake (alatunnisteen modaali) tai tumma
@@ -1211,25 +1211,29 @@ const POLICY_NOTICE_LOCALE: Record<string, string> = {
   ko: 'ko-KR', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', sv: 'sv-SE',
 };
 const POLICY_NOTICE_TEXT: Record<string, string> = {
-  en: 'Updated {{date}}: our contact forms now check with Cloudflare Turnstile that a message is sent by a person.',
+  en: 'Updated {{date}}: our contact forms now use Cloudflare Turnstile to check that messages come from a person.',
   fi: 'Päivitetty {{date}}: yhteydenottolomakkeemme tarkistavat nyt Cloudflare Turnstilella, että viestin lähettää ihminen.',
   de: 'Aktualisiert am {{date}}: Unsere Kontaktformulare prüfen jetzt mit Cloudflare Turnstile, ob eine Nachricht von einem Menschen stammt.',
   ja: '{{date}}更新：お問い合わせフォームで、送信者が人であることを Cloudflare Turnstile で確認するようになりました。',
-  es: 'Actualizado el {{date}}: nuestros formularios de contacto comprueban ahora con Cloudflare Turnstile que el mensaje lo envía una persona.',
+  es: 'Actualizado el {{date}}: nuestros formularios de contacto usan ahora Cloudflare Turnstile para comprobar que cada mensaje lo envía una persona.',
   'pt-BR': 'Atualizado em {{date}}: nossos formulários de contato agora verificam com o Cloudflare Turnstile se a mensagem é enviada por uma pessoa.',
   'zh-CN': '{{date}}更新：我们的联系表单现在会通过 Cloudflare Turnstile 确认留言由真人发送。',
-  ko: '{{date}} 업데이트: 이제 문의 양식에서 Cloudflare Turnstile로 메시지를 보내는 분이 사람인지 확인합니다.',
-  fr: 'Mis à jour le {{date}} : nos formulaires de contact vérifient désormais avec Cloudflare Turnstile que le message est envoyé par une personne.',
-  it: 'Aggiornato il {{date}}: i nostri moduli di contatto ora verificano con Cloudflare Turnstile che il messaggio sia inviato da una persona.',
+  ko: '{{date}} 업데이트: 이제 문의 양식에서 Cloudflare Turnstile로 메시지를 사람이 보내는지 확인합니다.',
+  fr: 'Mis à jour le {{date}} : nos formulaires de contact vérifient désormais, grâce à Cloudflare Turnstile, que les messages proviennent bien d’une personne.',
+  it: 'Aggiornato il {{date}}: i nostri moduli di contatto ora verificano con Cloudflare Turnstile che il messaggio provenga da una persona.',
   nl: 'Bijgewerkt op {{date}}: onze contactformulieren controleren nu met Cloudflare Turnstile of een bericht door een persoon wordt verstuurd.',
   sv: 'Uppdaterad {{date}}: våra kontaktformulär kontrollerar nu med Cloudflare Turnstile att meddelandet skickas av en människa.',
 };
+/** Kuun ensimmäinen päivä järjestysluvuksi, kuten kielen oikeinkirjoitus vaatii (Intl.DateTimeFormat ei tee sitä). */
+const POLICY_NOTICE_FIRST: Record<string, string> = { fr: '1er', it: '1º', 'pt-BR': '1º' };
 function policyNoticeText(lang: string): string | null {
   if (Date.now() >= POLICY_NOTICE.until) return null;
   const tmpl = POLICY_NOTICE_TEXT[lang] ?? POLICY_NOTICE_TEXT.en;
   let date = POLICY_NOTICE.date.slice(0, 10);
   try {
     date = new Intl.DateTimeFormat(POLICY_NOTICE_LOCALE[lang] ?? 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Helsinki' }).format(new Date(POLICY_NOTICE.date));
+    const first = POLICY_NOTICE_FIRST[lang];
+    if (first) date = date.replace(/^1(?=\s)/, first);
   } catch { /* Intl puuttuu: ISO-päivä */ }
   return tmpl.replace('{{date}}', date);
 }
