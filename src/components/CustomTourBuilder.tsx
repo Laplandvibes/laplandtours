@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'rea
 import { CheckCircle, Send } from 'lucide-react';
 import PhotoCredit from './PhotoCredit';
 import { useLang, useLocalePath, useHtmlLang, type CopyLang, copyLang } from '../i18n/useLang';
+import { useTurnstile, TurnstileFallback } from '../shared/Footer';
 
 /**
  * Trip planner (/design-tour). Rewritten 2026-09-11.
@@ -19,6 +20,11 @@ import { useLang, useLocalePath, useHtmlLang, type CopyLang, copyLang } from '..
  * the funnel events tour_builder_view/start/blocked/submit/success/error.
  * Field names `name`, `email`, `dates`, `message`, `website` are part of the
  * gate and stay.
+ *
+ * Cloudflare Turnstile since 2026-12-01 (same hook as the footer contact form,
+ * shared/Footer.tsx): the script loads on the first choice, the token is sent as
+ * turnstileToken + turnstileGroup, and a failed check shows TurnstileFallback
+ * (reason, address and the brief prefilled in a mailto) instead of failing silently.
  *
  * The repo has no .env and CI builds from a clean clone, so the endpoint and
  * the public anon key are literals (same reason as Home.tsx / NewsletterPopup).
@@ -819,6 +825,7 @@ export default function CustomTourBuilder() {
   const [message, setMessage] = useState('');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
+  const [brief, setBrief] = useState(''); // last composed brief, prefilled in the mailto if the check fails
 
   const toggle = (set: Set<number>, i: number, setter: (s: Set<number>) => void) => {
     const next = new Set(set);
@@ -858,7 +865,9 @@ export default function CustomTourBuilder() {
     return () => io.disconnect();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  const verify = useTurnstile('tour');
   const trackStart = () => {
+    verify.start();
     if (startTracked.current) return;
     startTracked.current = true;
     track('tour_builder_start', funnelData);
@@ -905,8 +914,16 @@ export default function CustomTourBuilder() {
     ].join('\n');
     const website = String(new FormData(e.target as HTMLFormElement).get('website') ?? '');
 
-    track('tour_builder_submit', funnelData);
+    setBrief(body);
     setStatus('sending');
+    // No token, no request: that is blocked, not submit (the funnel must not count a send that never left).
+    const ts = await verify.getToken();
+    if (!ts) {
+      setStatus('idle');
+      track('tour_builder_blocked', { ...funnelData, reason: 'verify' });
+      return;
+    }
+    track('tour_builder_submit', funnelData);
     try {
       const res = await fetch(CONTACT_ENDPOINT, {
         method: 'POST',
@@ -918,13 +935,23 @@ export default function CustomTourBuilder() {
           subject: `${c.subjectPrefix} ${name.trim()}`.trim(),
           message: body,
           website, // honeypot: bots fill it, people never see it
+          turnstileToken: ts.token,
+          turnstileGroup: ts.group,
         }),
       });
+      verify.spend();
+      if (res.status === 403 && (await res.json().catch(() => null))?.code === 'TURNSTILE') {
+        verify.setFailed(true);
+        setStatus('idle');
+        track('tour_builder_error', { ...funnelData, reason: 'verify' });
+        return;
+      }
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       track('tour_builder_success', funnelData);
       setSentTo(email.trim());
       setStatus('success');
     } catch (err) {
+      verify.spend();
       track('tour_builder_error', { ...funnelData, reason: err instanceof Error ? err.message : 'network' });
       setStatus('error');
     }
@@ -1154,6 +1181,9 @@ export default function CustomTourBuilder() {
                     {/* Honeypot: hidden from people, filled by bots; the edge function
                         returns 200 and sends nothing when it is set. */}
                     <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute left-[-9999px] w-px h-px opacity-0" />
+                    {verify.failed && (
+                      <TurnstileFallback lang={lang} form="tour_builder" tone="dark" subject={`${c.subjectPrefix} ${name.trim()}`.trim()} body={brief || message} />
+                    )}
                     {status === 'error' && (
                       <p role="alert" className="font-body text-sm text-red-300">
                         {c.errorMsg}{' '}
@@ -1163,6 +1193,9 @@ export default function CustomTourBuilder() {
                   </div>
                 )}
               </div>
+
+              {/* Turnstile: invisible check renders nothing here; kept outside the steps so it survives step changes. */}
+              <div ref={verify.ref} />
 
               {/* Navigation. Fixed height and a fixed left slot: the reassurance
                   line used to sit here on step 1 only, wrapped to two lines on a
