@@ -1,0 +1,24 @@
+// node katso.mjs <domain> <ulos> [/polku,/polku2] : englannin sivut 390 ja 1280 px, Sembo-kohdat, kuvat ja konsolivirheet
+import { chromium } from 'playwright-core'; import { mkdirSync, writeFileSync } from 'node:fs';
+const [D, OUT, SIVUT] = process.argv.slice(2); const U = 'https://' + D; mkdirSync(OUT, { recursive: true }); const t0 = Date.now();
+const MUU = /^\/(fi|de|ja|es|br|cn|kr|fr|it|nl|sv)(\/|$)/;
+let lista = SIVUT ? SIVUT.split(',') : null;
+if (!lista) { const g = async (u) => (await (await fetch(u)).text()).match(/(?<=<loc>)[^<]+/g) || []; let L = await g(U + '/sitemap.xml'); if (L.length && L.every((x) => x.endsWith('.xml'))) L = (await Promise.all(L.map(g))).flat(); lista = [...new Set(L.map((x) => new URL(x).pathname))].filter((p) => !MUU.test(p)); }
+const b = await chromium.launch({ channel: 'chrome' });
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36';
+const avaa = async (polku, w) => { const c = await b.newContext({ viewport: { width: w, height: w < 700 ? 844 : 800 }, deviceScaleFactor: w < 700 ? 2 : 1, isMobile: w < 700, hasTouch: w < 700, userAgent: UA, locale: 'en-GB' });
+  await c.addInitScript(() => { try { localStorage.setItem('lv_locale_choice', 'en'); } catch {} }); const p = await c.newPage(); const v = [];
+  p.on('pageerror', (e) => v.push('SIVU ' + String(e).slice(0, 180))); p.on('console', (m) => m.type() === 'error' && v.push(m.text().slice(0, 180)));
+  const r = await p.goto(U + polku, { waitUntil: 'load', timeout: 45000 }); await p.waitForSelector('h1', { timeout: 20000 }); await p.waitForTimeout(1200);
+  await p.getByRole('button', { name: /^(Reject|Decline)/ }).first().click({ timeout: 1500 }).catch(() => {});
+  const h = await p.evaluate(() => document.documentElement.scrollHeight); for (let y = 0; y < h; y += 700) { await p.evaluate((q) => scrollTo(0, q), y); await p.waitForTimeout(40); } await p.waitForTimeout(300); return { c, p, v, s: r.status() }; };
+const HAE = () => { const o = []; const w = document.createTreeWalker(document.body, 4); let n, i = 0; while ((n = w.nextNode())) { const e = n.parentElement; if (!/Sembo/.test(n.data) || e.closest('script,style,noscript,template')) continue; e.setAttribute('data-kohta', i); const r = e.getBoundingClientRect(); const a = e.closest('a,button'); const x = document.createRange(); x.selectNodeContents(n); const t = x.getBoundingClientRect(); const k = (a || e).getBoundingClientRect();
+  o.push({ i: i++, teksti: n.data.replace(/\s+/g, ' ').trim(), nakyy: r.width > 1 && r.height > 1 && getComputedStyle(e).visibility !== 'hidden', nappi: !!a, rivit: new Set([...x.getClientRects()].map((q) => Math.round(q.top))).size, yli: t.right > k.right + 1 || t.left < k.left - 1 || t.right > innerWidth + 1 || t.bottom > k.bottom + 1, koko: [Math.round(k.width), Math.round(k.height)] }); } return { o, sw: document.documentElement.scrollWidth, w: document.documentElement.clientWidth, lang: document.documentElement.lang }; };
+const T = {}; const rinnan = async (tyot, f, R = 6) => { const j = [...tyot]; await Promise.all(Array.from({ length: R }, async () => { while (j.length) await f(j.shift()); })); };
+let osumat = lista; if (!SIVUT) { osumat = []; await rinnan(lista, async (polku) => { try { const { c, p } = await avaa(polku, 1280); const m = await p.evaluate(HAE); if (m.o.length || polku === '/') osumat.push(polku); await c.close(); } catch (e) { console.log('LUKU EI ONNISTUNUT', polku, String(e).slice(0, 120)); } }); }
+await rinnan(osumat.flatMap((p) => [[p, 390], [p, 1280]]), async ([polku, w]) => { const n = (polku.replace(/\//g, '_').replace(/^_|_$/g, '') || 'etusivu') + '-' + w;
+  try { const { c, p, v, s } = await avaa(polku, w); await p.addStyleTag({ content: '[class*="nudge"],.lvn:not(.lvn-kiintea),.lv-nl-root{display:none!important}' }).catch(() => {}); const m = await p.evaluate(HAE); const kuvat = [];
+    let ed = -1e9; for (const k of m.o.filter((q) => q.nakyy)) { if (kuvat.length > 3) break; const y = await p.evaluate((i) => { const e = document.querySelector(`[data-kohta="${i}"]`); e.scrollIntoView({ block: 'center' }); return scrollY; }, k.i); if (Math.abs(y - ed) < 250) continue; ed = y; await p.waitForTimeout(350); const f = `${n}-${k.i}.jpg`; await p.screenshot({ path: `${OUT}/${f}`, type: 'jpeg', quality: 80 }); kuvat.push(f); }
+    if (!kuvat.length) { await p.evaluate(() => scrollTo(0, 0)); await p.waitForTimeout(300); await p.screenshot({ path: `${OUT}/${n}-alku.jpg`, type: 'jpeg', quality: 80 }); }
+    T[`${polku} ${w}`] = { s, ...m, v, kuvat }; await c.close(); } catch (e) { T[`${polku} ${w}`] = { virhe: String(e).slice(0, 200) }; } });
+await b.close(); writeFileSync(`${OUT}/tulos.json`, JSON.stringify(T, null, 1)); console.log(D, 'sivuja', lista.length, 'osumia', osumat.length, ((Date.now() - t0) / 1000).toFixed(0) + ' s');

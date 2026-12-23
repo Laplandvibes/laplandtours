@@ -1,0 +1,24 @@
+name: Tekstitarkistus (ei julkaise)
+on:
+  push:
+    branches: [tarkistus-sembo]
+jobs:
+  katso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        sivu: [{"d": "laplandkids.com", "p": ""}, {"d": "laplandtours.online", "p": ""}, {"d": "laplandhuskysafaris.com", "p": ""}, {"d": "laplandhoteldeals.com", "p": ""}, {"d": "laplandvisit.com", "p": ""}, {"d": "laplandflights.fi", "p": ""}, {"d": "laplanddining.com", "p": ""}, {"d": "laplanddeals.com", "p": ""}, {"d": "laplandstays.com", "p": ""}, {"d": "laplandnature.com", "p": ""}, {"d": "laplandbars.com", "p": ""}]
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir ../k && cp katso.mjs ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 && node katso.mjs "${{ matrix.sivu.d }}" ulos "${{ matrix.sivu.p }}" && mv ulos "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.sivu.d }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
