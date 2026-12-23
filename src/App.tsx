@@ -4,7 +4,8 @@ import type { JSX } from 'react';
 import { onRouteChange, initOutboundTracking, initScrollDepth } from './lib/analytics';
 import Nav from './components/Nav';
 import Footer from './shared/Footer';
-import CookieBanner from './shared/CookieBanner';
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup';
 const Home = lazy(() => import('./pages/Home'))
 const LaplandHolidays = lazy(() => import('./pages/LaplandHolidays'))
@@ -177,7 +178,6 @@ function localizedRoutes(path: string, element: JSX.Element) {
 }
 
 function AppShell() {
-  const lang = useLang();
   return (
     <>
       <LocaleAutoRedirect />
@@ -215,7 +215,7 @@ function AppShell() {
       </MainOrDiv>
       <FooterByLang />
 
-      <CookieBanner consentKey="laplandtours_cookie_consent" lang={lang} />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
     </>
   );
