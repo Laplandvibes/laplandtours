@@ -52,8 +52,8 @@ export const rails: RailCard[] = [
         label: '01  ·  Stay',
         headline: 'A bed in Lapland',
         body:
-          'From hotel rooms in Rovaniemi to glass igloos in Saariselkä. Compare on Sembo and book on the partner site.',
-        priceLine: 'Live prices on Sembo · book direct on the partner site',
+          'From hotel rooms in Rovaniemi to glass igloos in Saariselkä. Compare on Sembo or Trip.com and book on the partner site.',
+        priceLine: 'Live prices on Sembo or Trip.com · book direct on the partner site',
         ctaLabel: 'Browse Lapland hotels',
       },
       fi: {
