@@ -17,20 +17,9 @@ import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
 import { setPageMeta, breadcrumbList, faqPageSchema, travelAgencySchema } from '../lib/meta';
 import { routeMeta } from '../lib/routeMeta';
-import { useLang, useLocalePath, type CopyLang, copyLang, LANG_TO_PREFIX } from '../i18n/useLang';
+import { useLang, type CopyLang, copyLang, LANG_TO_PREFIX } from '../i18n/useLang';
 import { AppPromoHero } from '../components/AppPromo';
 
-// Shared network creds hardcoded (public anon key) — SAME reason as this
-// site's NewsletterPopup.tsx: the repo has no .env and .gitignore forbids one
-// (`.env` + `.env.*`), and CI (.github/workflows/deploy.yml, on: push) builds
-// from a clean clone. `import.meta.env.VITE_SUPABASE_URL` therefore compiled
-// to undefined and this form POSTed to
-// https://laplandtours.online/undefined/functions/v1/send-welcome-email → 405.
-// Measured live 2026-08-21; the popup was fixed this way earlier, the inline
-// form was missed. Do not reintroduce an env read here.
-const SUPABASE_URL = 'https://oogioaxmfnqcbvjbcodh.supabase.co';
-const SUPABASE_ANON_KEY =
-  'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9vZ2lvYXhtZm5xY2J2amJjb2RoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ4NjMyNDIsImV4cCI6MjA5MDQzOTI0Mn0.eTfgsux0zV3_gPyFRUcE8M_-DuDpU2xE9gehQM9pz54';
 
 // Otsikko ja kuvaus: routeMeta('/') eli scripts/routes.json, sama lähde kuin esirenderöinnillä.
 const META: Record<CopyLang, { canonical: string; breadcrumbHome: string }> = {
@@ -50,7 +39,6 @@ const META: Record<CopyLang, { canonical: string; breadcrumbHome: string }> = {
 
 export default function Home() {
   const lang = useLang();
-  const lp = useLocalePath();
   const meta = META[copyLang(lang)];
   const { title, description } = routeMeta('/', lang);
   useEffect(() => {
