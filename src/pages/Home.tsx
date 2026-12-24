@@ -3,7 +3,7 @@ import scandinavianoutdoorRail from '../shared/ads/rails/scandinavianoutdoor'
 import scandinavianoutdoorPicks from '../shared/ads/data/scandinavianoutdoorPicks'
 import { useEffect } from 'react';
 import Hero from '../components/Hero';
-import NewsletterInline from '../shared/NewsletterInline';
+import Newsletter from '../components/Newsletter';
 import BuildYourOwn from '../components/BuildYourOwn';
 import DriveToLapland from '../components/DriveToLapland';
 import BookableActivities from '../components/BookableActivities';
@@ -98,19 +98,10 @@ export default function Home() {
       <SeasonStrip />
       <SectionTeasers />
       <FAQ />
-      {/* [LV-CONSENT-KIELI 2026-08-16] lang eksplisiittisesti URL:sta: ilman
-          proppia komponentti luki document.documentElement.lang render-hetkellä
-          → suostumus jäi väärälle kielelle kielenvaihdon jälkeen.
-          privacyHref lokaaliprefiksillä (hubin 0bf517d-malli). */}
-      <NewsletterInline
-        siteId="laplandtours"
-        lang={lang}
-        privacyHref={lp('/privacy')}
-        supabaseUrl={SUPABASE_URL}
-        supabaseAnonKey={SUPABASE_ANON_KEY}
-      />
       <div className="bg-deep-night py-6 px-4">
         <AffiliateDisclosure variant="full" />
       </div>
+
+      <Newsletter />
     </>  );
 }
