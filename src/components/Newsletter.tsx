@@ -4,7 +4,7 @@ import { trackNewsletterSignup } from '../lib/analytics';
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/uutiskirje';
 
 /**
- * Verkoston yhteinen uutiskirjekortti (Vesa 23.12.2026: sama kaikilla sivustoilla, sääntö 118). Sivusto valitsee vain johdannon aiheen.
+ * Verkoston yhteinen uutiskirjekortti (Vesa 23.12.2026: sama kaikilla sivustoilla, sääntö 118). Sivusto valitsee vain johdannon aiheen ja yläreunan värin, joka on sama kuin yllä olevassa tummassa osiossa.
  * Otsikko, nappi, kuva, suostumus ja mitat tulevat yhteisestä osasta (lv-ops shared/uutiskirje), eikä niitä muuteta täällä.
  * Lähdetunnus `laplandtours-inline` pysyy samana, jotta tilausluvut jatkuvat. Kortti on sivun viimeinen osio. Ei lupauksia hälytyksistä.
  */
@@ -31,6 +31,7 @@ export default function Newsletter() {
       source="laplandtours-inline"
       lang={lang}
       intro={JOHDANTO}
+      topColor="var(--color-deep-night)"
       supabaseUrl={SUPABASE_URL}
       supabaseAnonKey={SUPABASE_ANON_KEY}
       onSubscribed={trackNewsletterSignup}
