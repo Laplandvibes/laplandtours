@@ -1,0 +1,43 @@
+[
+ {
+  "name": "etusivu",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "huvilat",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/villas/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "huvila-star",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/villas/star-arctic-suite/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kohteet",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/destinations/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kohde-levi",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/destinations/levi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "etusivu-kesa",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/",
+  "locale": "fi-FI",
+  "nowClock": "2027-06-20T10:00:00Z"
+ },
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/de/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "etusivu-ja",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/ja/",
+  "locale": "ja-JP"
+ }
+]
