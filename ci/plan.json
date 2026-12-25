@@ -1,0 +1,53 @@
+[
+ {
+  "name": "etusivu",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/de/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "etusivu-ja",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/ja/",
+  "locale": "ja-JP"
+ },
+ {
+  "name": "etusivu-zh",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/zh/",
+  "locale": "zh-CN"
+ },
+ {
+  "name": "arcora",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/news/arcora-torassieppi-muonio-opening/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "uutiset",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/news/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "huvilat-de",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/de/villas/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "lomake-de",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/de/private-inquiry/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "kohde-levi-fr",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fr/destinations/levi/",
+  "locale": "fr-FR"
+ },
+ {
+  "name": "etusivu-kesa",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/",
+  "locale": "fi-FI",
+  "nowClock": "2027-06-20T10:00:00Z"
+ }
+]
