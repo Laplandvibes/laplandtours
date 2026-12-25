@@ -1,0 +1,124 @@
+[
+ {
+  "name": "01-etusivu",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "02-levi",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/city/levi/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "03-ravintolat",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/restaurants/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "04-paikat",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/cities/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "05-fine-dining",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/fine-dining/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "06-paikallinen",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/local-food/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "07-historia",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/food-history/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "08-yoton-yo",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/midnight-sun-dining/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "09-meista",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/about/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "10-uutiset",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/news/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "12-404",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/ei-loydy/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "17-luosto",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/city/luosto/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "20-juhla-etusivu",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/",
+  "nowClock": "2026-12-25T10:00:00Z"
+ },
+ {
+  "name": "21-juhla-levi",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/city/levi/",
+  "nowClock": "2026-12-25T10:00:00Z"
+ },
+ {
+  "name": "22-juhla-ravintolat",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/restaurants/",
+  "nowClock": "2026-12-25T10:00:00Z"
+ },
+ {
+  "name": "30-etusivu-de",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/de/",
+  "nowClock": "2026-12-22T13:00:00Z",
+  "locale": "de-DE"
+ },
+ {
+  "name": "30-etusivu-ja",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/ja/",
+  "nowClock": "2026-12-22T13:00:00Z",
+  "locale": "ja-JP"
+ },
+ {
+  "name": "30-etusivu-fr",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fr/",
+  "nowClock": "2026-12-22T13:00:00Z",
+  "locale": "fr-FR"
+ },
+ {
+  "name": "30-etusivu-ko",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/kr/",
+  "nowClock": "2026-12-22T13:00:00Z",
+  "locale": "ko-KR"
+ },
+ {
+  "name": "31-levi-de",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/de/city/levi/",
+  "nowClock": "2026-12-22T13:00:00Z",
+  "locale": "de-DE"
+ },
+ {
+  "name": "31-levi-ja",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/ja/city/levi/",
+  "nowClock": "2026-12-22T13:00:00Z",
+  "locale": "ja-JP"
+ },
+ {
+  "name": "31-levi-nl",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/nl/city/levi/",
+  "nowClock": "2026-12-22T13:00:00Z",
+  "locale": "nl-NL"
+ },
+ {
+  "name": "32-kesa-etusivu",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/",
+  "nowClock": "2026-07-07T10:00:00Z"
+ }
+]
