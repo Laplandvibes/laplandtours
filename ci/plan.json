@@ -1,0 +1,17 @@
+[
+ {
+  "name": "kansallispuistot",
+  "before": "https://laplandnature.com/fi/national-parks/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/national-parks/"
+ },
+ {
+  "name": "luonnonsuojelu",
+  "before": "https://laplandnature.com/fi/conservation/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/conservation/"
+ },
+ {
+  "name": "etusivu-it",
+  "before": "https://laplandnature.com/it/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/it/"
+ }
+]
