@@ -1,0 +1,47 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandnature.com/fi/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/"
+ },
+ {
+  "name": "kansallispuistot",
+  "before": "https://laplandnature.com/fi/national-parks/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/national-parks/"
+ },
+ {
+  "name": "vaellus",
+  "before": "https://laplandnature.com/fi/hiking-trails/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/hiking-trails/"
+ },
+ {
+  "name": "elaimet",
+  "before": "https://laplandnature.com/fi/wildlife/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/wildlife/"
+ },
+ {
+  "name": "revontulet",
+  "before": "https://laplandnature.com/fi/northern-lights/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/northern-lights/"
+ },
+ {
+  "name": "vuodenajat",
+  "before": "https://laplandnature.com/fi/seasons/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/seasons/"
+ },
+ {
+  "name": "luonnonsuojelu",
+  "before": "https://laplandnature.com/fi/conservation/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/conservation/"
+ },
+ {
+  "name": "vesistot",
+  "before": "https://laplandnature.com/fi/freshwater/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/freshwater/"
+ },
+ {
+  "name": "karhut",
+  "before": "https://laplandnature.com/fi/bear-kuusamo/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/bear-kuusamo/"
+ }
+]
