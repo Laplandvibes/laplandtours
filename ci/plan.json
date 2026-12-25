@@ -1,0 +1,62 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandluxuryvillas.com/fi/"
+ },
+ {
+  "name": "huvilat",
+  "before": "https://laplandluxuryvillas.com/fi/villas/"
+ },
+ {
+  "name": "huvila-star",
+  "before": "https://laplandluxuryvillas.com/fi/villas/star-arctic-suite/"
+ },
+ {
+  "name": "huvila-nellim",
+  "before": "https://laplandluxuryvillas.com/fi/villas/wilderness-hotel-nellim-aurora-bubble/"
+ },
+ {
+  "name": "sviitit",
+  "before": "https://laplandluxuryvillas.com/fi/suites/"
+ },
+ {
+  "name": "kohteet",
+  "before": "https://laplandluxuryvillas.com/fi/destinations/"
+ },
+ {
+  "name": "kohde-levi",
+  "before": "https://laplandluxuryvillas.com/fi/destinations/levi/"
+ },
+ {
+  "name": "retket",
+  "before": "https://laplandluxuryvillas.com/fi/experiences/"
+ },
+ {
+  "name": "yoton-yo",
+  "before": "https://laplandluxuryvillas.com/fi/midnight-sun/"
+ },
+ {
+  "name": "lomake",
+  "before": "https://laplandluxuryvillas.com/fi/private-inquiry/"
+ },
+ {
+  "name": "tietoa",
+  "before": "https://laplandluxuryvillas.com/fi/about/"
+ },
+ {
+  "name": "yhteys",
+  "before": "https://laplandluxuryvillas.com/fi/contact/"
+ },
+ {
+  "name": "uutiset",
+  "before": "https://laplandluxuryvillas.com/fi/news/"
+ },
+ {
+  "name": "uutinen",
+  "before": "https://laplandluxuryvillas.com/fi/news/arcora-torassieppi-muonio-opening/"
+ },
+ {
+  "name": "tietosuoja",
+  "before": "https://laplandluxuryvillas.com/fi/privacy/"
+ }
+]
