@@ -1,0 +1,16 @@
+[
+ {"name":"etusivu","before":"https://laplandbars.com/fi/"},
+ {"name":"baarit","before":"https://laplandbars.com/fi/bars/"},
+ {"name":"rovaniemi","before":"https://laplandbars.com/fi/city/rovaniemi/"},
+ {"name":"salla","before":"https://laplandbars.com/fi/city/salla/"},
+ {"name":"jaabaarit","before":"https://laplandbars.com/fi/ice-bars/"},
+ {"name":"afterski","before":"https://laplandbars.com/fi/apres-ski/"},
+ {"name":"cocktailit","before":"https://laplandbars.com/fi/cocktails/"},
+ {"name":"kasityooluet","before":"https://laplandbars.com/fi/craft-beer/"},
+ {"name":"juomakulttuuri","before":"https://laplandbars.com/fi/drinking-culture/"},
+ {"name":"tietoa","before":"https://laplandbars.com/fi/about/"},
+ {"name":"tietosuoja","before":"https://laplandbars.com/fi/privacy/"},
+ {"name":"404","before":"https://laplandbars.com/fi/ei-ole-olemassa/"},
+ {"name":"etusivu-de","before":"https://laplandbars.com/de/"},
+ {"name":"etusivu-ja","before":"https://laplandbars.com/ja/"}
+]
