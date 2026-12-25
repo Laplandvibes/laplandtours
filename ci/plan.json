@@ -1,0 +1,21 @@
+[
+ {"name":"etusivu","before":"https://laplandnature.com/fi/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/"},
+ {"name":"etusivu-de","before":"https://laplandnature.com/de/","now":"https://uusi-ilme.laplandnature.pages.dev/de/"},
+ {"name":"etusivu-ja","before":"https://laplandnature.com/ja/","now":"https://uusi-ilme.laplandnature.pages.dev/ja/"},
+ {"name":"kansallispuistot","before":"https://laplandnature.com/fi/national-parks/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/national-parks/"},
+ {"name":"revontulet","before":"https://laplandnature.com/fi/northern-lights/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/northern-lights/"},
+ {"name":"elaimisto","before":"https://laplandnature.com/fi/wildlife/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/wildlife/"},
+ {"name":"bear-kuusamo","before":"https://laplandnature.com/fi/bear-kuusamo/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/bear-kuusamo/"},
+ {"name":"vuodenajat","before":"https://laplandnature.com/fi/seasons/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/seasons/"},
+ {"name":"vaellusreitit","before":"https://laplandnature.com/fi/hiking-trails/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/hiking-trails/"},
+ {"name":"luonnonsuojelu","before":"https://laplandnature.com/fi/conservation/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/conservation/"},
+ {"name":"vesistot","before":"https://laplandnature.com/fi/freshwater/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/freshwater/"},
+ {"name":"viiankiaapa","before":"https://laplandnature.com/fi/from-above/viiankiaapa/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/from-above/viiankiaapa/"},
+ {"name":"toimituslinja","before":"https://laplandnature.com/fi/editorial-policy/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/editorial-policy/"},
+ {"name":"uutiset","before":"https://laplandnature.com/fi/news/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/news/"},
+ {"name":"uutinen","before":"https://laplandnature.com/fi/news/syote-bioblitz-1549-species-2026/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/news/syote-bioblitz-1549-species-2026/"},
+ {"name":"tietosuoja","before":"https://laplandnature.com/fi/privacy/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/privacy/"},
+ {"name":"kayttoehdot","before":"https://laplandnature.com/fi/terms/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/terms/"},
+ {"name":"evasteet","before":"https://laplandnature.com/fi/cookie-policy/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/cookie-policy/"},
+ {"name":"404","before":"https://laplandnature.com/fi/ei-ole-tallaista-sivua/","now":"https://uusi-ilme.laplandnature.pages.dev/fi/ei-ole-tallaista-sivua/"}
+]
