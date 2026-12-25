@@ -1,0 +1,57 @@
+[
+ {
+  "name": "01-etusivu",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "05-fine-dining",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/fine-dining/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "05-fine-dining-de",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/de/fine-dining/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "14-evasteet",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/cookie-policy/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "17-luosto",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/city/luosto/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "20-juhla-etusivu",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/",
+  "nowClock": "2026-12-25T10:00:00Z"
+ },
+ {
+  "name": "21-yo-etusivu",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/",
+  "nowClock": "2026-12-22T01:30:00Z"
+ },
+ {
+  "name": "30-etusivu-de",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/de/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "30-etusivu-ja",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/ja/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "30-etusivu-nl",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/nl/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "30-etusivu-kr",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/kr/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ }
+]
