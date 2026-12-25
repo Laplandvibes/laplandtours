@@ -1,0 +1,107 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandkids.com/fi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "joulupukki",
+  "before": "https://laplandkids.com/fi/santa-claus/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "aktiviteetit",
+  "before": "https://laplandkids.com/fi/activities/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "talvi",
+  "before": "https://laplandkids.com/fi/winter-activities/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kesa",
+  "before": "https://laplandkids.com/fi/summer-activities/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kohteet",
+  "before": "https://laplandkids.com/fi/destinations/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "rovaniemi",
+  "before": "https://laplandkids.com/fi/destinations/rovaniemi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "levi",
+  "before": "https://laplandkids.com/fi/destinations/levi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "ruka",
+  "before": "https://laplandkids.com/fi/destinations/ruka/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kemi",
+  "before": "https://laplandkids.com/fi/destinations/kemi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "oulu",
+  "before": "https://laplandkids.com/fi/destinations/oulu/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "haaparanta",
+  "before": "https://laplandkids.com/fi/destinations/haaparanta/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "tornio",
+  "before": "https://laplandkids.com/fi/destinations/tornio/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "ikaopas",
+  "before": "https://laplandkids.com/fi/age-guide/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "ohjelmat",
+  "before": "https://laplandkids.com/fi/itineraries/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kaytannon",
+  "before": "https://laplandkids.com/fi/practical-info/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "tietoa",
+  "before": "https://laplandkids.com/fi/about/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "tietosuoja",
+  "before": "https://laplandkids.com/fi/privacy/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "404",
+  "before": "https://laplandkids.com/fi/tata-sivua-ei-ole/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "etusivu-de",
+  "before": "https://laplandkids.com/de/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "etusivu-ja",
+  "before": "https://laplandkids.com/ja/",
+  "locale": "ja-JP"
+ }
+]
