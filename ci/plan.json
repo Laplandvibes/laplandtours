@@ -1,0 +1,74 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandfood.com/fi/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "marjaopas",
+  "before": "https://laplandfood.com/fi/berries/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/berries/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "mustikka",
+  "before": "https://laplandfood.com/fi/bilberry/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/bilberry/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "lohikeitto",
+  "before": "https://laplandfood.com/fi/lohikeitto/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/lohikeitto/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "perinnereseptit",
+  "before": "https://laplandfood.com/fi/traditional-recipes/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/traditional-recipes/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "raaka-aineet",
+  "before": "https://laplandfood.com/fi/local-ingredients/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/local-ingredients/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "keraily",
+  "before": "https://laplandfood.com/fi/foraging-guide/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/foraging-guide/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "nykypaiva",
+  "before": "https://laplandfood.com/fi/modern-lapland/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/modern-lapland/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "ruokaretket",
+  "before": "https://laplandfood.com/fi/food-tours/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/food-tours/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "michelin",
+  "before": "https://laplandfood.com/fi/michelin-dining/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/michelin-dining/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "tietoa",
+  "before": "https://laplandfood.com/fi/about/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/about/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kayttoehdot",
+  "before": "https://laplandfood.com/fi/terms/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/terms/",
+  "locale": "fi-FI"
+ }
+]
