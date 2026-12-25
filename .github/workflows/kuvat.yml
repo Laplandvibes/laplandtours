@@ -1,0 +1,48 @@
+name: Pictures (does not publish)
+on:
+  push:
+    branches: [kuvat-hubi-ylakuvat]
+permissions:
+  contents: read
+jobs:
+  hero:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        w: [390]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 70 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || (sudo apt-get update -qq; timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null) || true
+      - run: fc-list | grep -ci cjk || echo VIKA no cjk
+      - run: mkdir ../k && cp -r ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 sharp
+      - run: cd ../k && node hero.mjs ${{ matrix.w }} "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hero-${{ matrix.w }}
+          path: ulos
+          retention-days: 3
+
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 70 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || (sudo apt-get update -qq; timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null) || true
+      - run: fc-list | grep -ci cjk || echo VIKA no cjk
+      - run: mkdir ../k && cp -r ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 sharp
+      - run: cd ../k && node shots.mjs "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shots
+          path: ulos
+          retention-days: 3
