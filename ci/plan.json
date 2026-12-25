@@ -1,0 +1,86 @@
+[
+ {
+  "name": "etusivu-de",
+  "before": "https://laplandnightlife.com/de/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/de/",
+  "locale": "de-DE",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "levi-de",
+  "before": "https://laplandnightlife.com/de/city/levi/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/de/city/levi/",
+  "locale": "de-DE",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "paikkakunnat-de",
+  "before": "https://laplandnightlife.com/de/cities/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/de/cities/",
+  "locale": "de-DE",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "yokerhot-de",
+  "before": "https://laplandnightlife.com/de/nightclubs/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/de/nightclubs/",
+  "locale": "de-DE",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "tapahtumat-de",
+  "before": "https://laplandnightlife.com/de/events/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/de/events/",
+  "locale": "de-DE",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "revontulibaarit-de",
+  "before": "https://laplandnightlife.com/de/aurora-bars/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/de/aurora-bars/",
+  "locale": "de-DE",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "etusivu-ja",
+  "before": "https://laplandnightlife.com/ja/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/ja/",
+  "locale": "ja-JP",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "levi-ja",
+  "before": "https://laplandnightlife.com/ja/city/levi/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/ja/city/levi/",
+  "locale": "ja-JP",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "paikkakunnat-ja",
+  "before": "https://laplandnightlife.com/ja/cities/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/ja/cities/",
+  "locale": "ja-JP",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "yokerhot-ja",
+  "before": "https://laplandnightlife.com/ja/nightclubs/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/ja/nightclubs/",
+  "locale": "ja-JP",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "tapahtumat-ja",
+  "before": "https://laplandnightlife.com/ja/events/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/ja/events/",
+  "locale": "ja-JP",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "revontulibaarit-ja",
+  "before": "https://laplandnightlife.com/ja/aurora-bars/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/ja/aurora-bars/",
+  "locale": "ja-JP",
+  "nowClock": "2026-12-29T19:30:00Z"
+ }
+]
