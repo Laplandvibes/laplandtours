@@ -1,0 +1,20 @@
+name: Form checks xmas (does not publish)
+on:
+  push:
+    branches: [lomakkeet-xmas-20261225]
+concurrency:
+  group: lomakkeet-xmas-20261225
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  koe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node lomakkeet.mjs "https://uusi-ilme.laplandchristmas.pages.dev"
