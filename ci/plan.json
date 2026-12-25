@@ -1,0 +1,87 @@
+[
+ {
+  "name": "01-etusivu",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "02-levi",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/city/levi/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "03-ravintolat",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/restaurants/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "04-paikat",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/cities/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "05-fine-dining",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/fine-dining/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "06-paikallinen",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/local-food/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "07-historia",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/food-history/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "08-yoton-yo",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/midnight-sun-dining/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "09-meista",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/about/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "10-uutiset",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/news/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "11-uutinen",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/news/kemi-snowcastle-moomin-cafe-opens/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "12-404",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/ei-loydy/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "13-tietosuoja",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/privacy/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "14-evasteet",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/cookie-policy/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "15-ehdot",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/terms/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "16-inari",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/city/inari/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ },
+ {
+  "name": "17-pyha",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/city/pyhatunturi/",
+  "nowClock": "2026-12-22T13:00:00Z"
+ }
+]
