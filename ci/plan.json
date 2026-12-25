@@ -1,0 +1,65 @@
+[
+ {
+  "name": "etusivu-2512",
+  "before": "https://uusi-ilme.laplandnightlife.pages.dev/fi/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-25T19:30:00Z"
+ },
+ {
+  "name": "levi-2512",
+  "before": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/levi/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/levi/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-25T19:30:00Z"
+ },
+ {
+  "name": "etusivu-0101",
+  "before": "https://uusi-ilme.laplandnightlife.pages.dev/fi/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/",
+  "locale": "fi-FI",
+  "nowClock": "2027-01-01T19:30:00Z"
+ },
+ {
+  "name": "levi-0101",
+  "before": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/levi/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/levi/",
+  "locale": "fi-FI",
+  "nowClock": "2027-01-01T19:30:00Z"
+ },
+ {
+  "name": "etusivu-3112",
+  "before": "https://uusi-ilme.laplandnightlife.pages.dev/fi/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-31T19:30:00Z"
+ },
+ {
+  "name": "levi-3112",
+  "before": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/levi/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/levi/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-31T19:30:00Z"
+ },
+ {
+  "name": "oulu",
+  "before": "https://laplandnightlife.com/fi/city/oulu/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/oulu/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "salla",
+  "before": "https://laplandnightlife.com/fi/city/salla/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/salla/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "kemi-en",
+  "before": "https://laplandnightlife.com/city/kemi/",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/city/kemi/",
+  "locale": "en-GB",
+  "nowClock": "2026-12-29T19:30:00Z"
+ }
+]
