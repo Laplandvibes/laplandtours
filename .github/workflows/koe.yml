@@ -1,0 +1,26 @@
+name: Visitor test (does not publish)
+on:
+  push:
+    branches: [kavijakoe-lux]
+permissions:
+  contents: read
+jobs:
+  koe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || true
+      - run: mkdir ../k && cp ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && OSOITE="https://uusi-ilme.laplandluxuryvillas-com.pages.dev" node koe.mjs
+      - if: always()
+        run: mkdir -p ulos && cp -r ../k/kuvat ../k/*.json ulos/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: koe
+          path: ulos
+          retention-days: 3
