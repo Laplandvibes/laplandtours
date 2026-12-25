@@ -1,0 +1,31 @@
+name: Visitor trial (does not publish)
+on:
+  push:
+    branches: [kokeilu-nl-a]
+concurrency:
+  group: kokeilu-nl-a
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  kuvat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        leveys: [kuvat, ilta, haku, uutiskirje, paluu, valikot, evasteet, avattavat, tapahtumat, virhesivu, kumppanit, linkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node kokeilu.mjs https://uusi-ilme.laplandnightlife.pages.dev https://laplandnightlife.com "$GITHUB_WORKSPACE/ulos" ${{ matrix.leveys }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: k-${{ matrix.leveys }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
