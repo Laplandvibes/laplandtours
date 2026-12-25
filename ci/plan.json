@@ -1,0 +1,62 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandfood.com/fi/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "hilla",
+  "before": "https://laplandfood.com/fi/cloudberry/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/cloudberry/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "poronkaristys",
+  "before": "https://laplandfood.com/fi/poronkaristys/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/poronkaristys/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "keraily",
+  "before": "https://laplandfood.com/fi/foraging-guide/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/foraging-guide/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "ruokaretket",
+  "before": "https://laplandfood.com/fi/food-tours/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/food-tours/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "tietosuoja",
+  "before": "https://laplandfood.com/fi/privacy/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/privacy/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "etusivu-de",
+  "before": "https://laplandfood.com/de/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/de/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "etusivu-ja",
+  "before": "https://laplandfood.com/ja/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/ja/",
+  "locale": "ja-JP"
+ },
+ {
+  "name": "etusivu-zh",
+  "before": "https://laplandfood.com/cn/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/cn/",
+  "locale": "zh-CN"
+ },
+ {
+  "name": "raaka-aineet",
+  "before": "https://laplandfood.com/fi/local-ingredients/",
+  "now": "https://uusi-ilme.laplandfood.pages.dev/fi/local-ingredients/",
+  "locale": "fi-FI"
+ }
+]
