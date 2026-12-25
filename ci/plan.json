@@ -1,0 +1,86 @@
+[
+ {
+  "name": "etusivu",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "paikkakunnat",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/cities/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "levi",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/levi/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "rovaniemi",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/rovaniemi/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "pyha-luosto",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/city/pyha-luosto/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "yokerhot",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/nightclubs/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "revontulibaarit",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/aurora-bars/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "tapahtumat",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/events/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "uusivuosi",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/new-year/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "valokuvaus",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/photography/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "kesaillat",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/summer-nights/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "vinkit",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/tips/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "tietosuoja",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/privacy/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ },
+ {
+  "name": "virhesivu",
+  "now": "https://uusi-ilme.laplandnightlife.pages.dev/fi/ei-tallaista-sivua/",
+  "locale": "fi-FI",
+  "nowClock": "2026-12-29T19:30:00Z"
+ }
+]
