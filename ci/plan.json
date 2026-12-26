@@ -1,0 +1,54 @@
+[
+ {
+  "name": "etusivu",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/"
+ },
+ {
+  "name": "kentat",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/airports/"
+ },
+ {
+  "name": "kentta-rovaniemi",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/airports/rovaniemi/"
+ },
+ {
+  "name": "kentta-kittila",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/airports/kittila/"
+ },
+ {
+  "name": "suorat-lennot",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/direct-flights/"
+ },
+ {
+  "name": "lentoaika",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/flight-time/"
+ },
+ {
+  "name": "lahto-helsinki",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/from/helsinki/"
+ },
+ {
+  "name": "lahto-lontoo",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/from/london/"
+ },
+ {
+  "name": "uutiset",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/news/"
+ },
+ {
+  "name": "juttu-lufthansa",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/news/lufthansa-munich-rovaniemi-starts-6-december/"
+ },
+ {
+  "name": "tietosuoja",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/privacy/"
+ },
+ {
+  "name": "ehdot",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/terms/"
+ },
+ {
+  "name": "evasteet",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/cookie-policy/"
+ }
+]
