@@ -1,0 +1,57 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandflights.fi/fi/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/"
+ },
+ {
+  "name": "kentat",
+  "before": "https://laplandflights.fi/fi/airports/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/airports/"
+ },
+ {
+  "name": "kentta-rovaniemi",
+  "before": "https://laplandflights.fi/fi/airports/rovaniemi/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/airports/rovaniemi/"
+ },
+ {
+  "name": "suorat-lennot",
+  "before": "https://laplandflights.fi/fi/direct-flights/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/direct-flights/"
+ },
+ {
+  "name": "lentoaika",
+  "before": "https://laplandflights.fi/fi/flight-time/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/flight-time/"
+ },
+ {
+  "name": "lahto-helsinki",
+  "before": "https://laplandflights.fi/fi/from/helsinki/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/from/helsinki/"
+ },
+ {
+  "name": "uutiset",
+  "before": "https://laplandflights.fi/fi/news/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/news/"
+ },
+ {
+  "name": "juttu-lufthansa",
+  "before": "https://laplandflights.fi/fi/news/lufthansa-munich-rovaniemi-starts-6-december/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/news/lufthansa-munich-rovaniemi-starts-6-december/"
+ },
+ {
+  "name": "tietosuoja",
+  "before": "https://laplandflights.fi/fi/privacy/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/privacy/"
+ },
+ {
+  "name": "etusivu-de",
+  "before": "https://laplandflights.fi/de/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/de/"
+ },
+ {
+  "name": "etusivu-ja",
+  "before": "https://laplandflights.fi/ja/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/ja/"
+ }
+]
