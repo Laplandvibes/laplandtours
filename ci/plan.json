@@ -1,0 +1,102 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandflights.fi/fi/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/"
+ },
+ {
+  "name": "kentat",
+  "before": "https://laplandflights.fi/fi/airports/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/airports/"
+ },
+ {
+  "name": "kentta-rovaniemi",
+  "before": "https://laplandflights.fi/fi/airports/rovaniemi/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/airports/rovaniemi/"
+ },
+ {
+  "name": "kentta-kittila",
+  "before": "https://laplandflights.fi/fi/airports/kittila/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/airports/kittila/"
+ },
+ {
+  "name": "suorat-lennot",
+  "before": "https://laplandflights.fi/fi/direct-flights/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/direct-flights/"
+ },
+ {
+  "name": "lentoaika",
+  "before": "https://laplandflights.fi/fi/flight-time/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/flight-time/"
+ },
+ {
+  "name": "lahto-helsinki",
+  "before": "https://laplandflights.fi/fi/from/helsinki/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/from/helsinki/"
+ },
+ {
+  "name": "lahto-lontoo",
+  "before": "https://laplandflights.fi/fi/from/london/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/from/london/"
+ },
+ {
+  "name": "uutiset",
+  "before": "https://laplandflights.fi/fi/news/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/news/"
+ },
+ {
+  "name": "juttu-lufthansa",
+  "before": "https://laplandflights.fi/fi/news/lufthansa-munich-rovaniemi-starts-6-december/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/news/lufthansa-munich-rovaniemi-starts-6-december/"
+ },
+ {
+  "name": "tietosuoja",
+  "before": "https://laplandflights.fi/fi/privacy/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/privacy/"
+ },
+ {
+  "name": "ehdot",
+  "before": "https://laplandflights.fi/fi/terms/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/terms/"
+ },
+ {
+  "name": "evasteet",
+  "before": "https://laplandflights.fi/fi/cookie-policy/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/fi/cookie-policy/"
+ },
+ {
+  "name": "etusivu-de",
+  "before": "https://laplandflights.fi/de/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/de/"
+ },
+ {
+  "name": "etusivu-ja",
+  "before": "https://laplandflights.fi/ja/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/ja/"
+ },
+ {
+  "name": "etusivu-en",
+  "before": "https://laplandflights.fi/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/"
+ },
+ {
+  "name": "kentat-de",
+  "before": "https://laplandflights.fi/de/airports/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/de/airports/"
+ },
+ {
+  "name": "kentat-ja",
+  "before": "https://laplandflights.fi/ja/airports/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/ja/airports/"
+ },
+ {
+  "name": "suorat-ja",
+  "before": "https://laplandflights.fi/ja/direct-flights/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/ja/direct-flights/"
+ },
+ {
+  "name": "lentoaika-de",
+  "before": "https://laplandflights.fi/de/flight-time/",
+  "now": "https://uusi-ilme.laplandflights.pages.dev/de/flight-time/"
+ }
+]
