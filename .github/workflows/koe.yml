@@ -1,0 +1,32 @@
+name: Visitor test (does not publish)
+on:
+  push:
+    branches: [koe-elava]
+concurrency:
+  group: koe-elava
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  koe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        leveys: [390, 1280, 1920, 2560]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || echo "no cjk font"
+      - run: mkdir ../k && cp ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node koe.mjs "https://uusi-ilme.laplanddining.pages.dev" "/fi/,/fi/@arki,/fi/restaurants/,/fi/restaurants/@arki,/fi/cities/,/fi/city/levi/,/fi/city/levi/@arki,/fi/city/kemi/,/fi/city/haparanda/,/fi/fine-dining/,/fi/midnight-sun-dining/,/fi/food-history/,/fi/local-food/,/fi/about/,/fi/news/,/fi/news/gallis-rovaniemi-bon-bistro-levi/,/de/,/ja/,/cn/,/kr/city/levi/" ${{ matrix.leveys }} "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: l${{ matrix.leveys }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
