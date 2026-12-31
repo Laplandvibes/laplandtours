@@ -1,0 +1,37 @@
+[
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/de/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "etusivu-ja",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/ja/",
+  "locale": "ja-JP"
+ },
+ {
+  "name": "etusivu-fr",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fr/",
+  "locale": "fr-FR"
+ },
+ {
+  "name": "etusivu-kr",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/kr/",
+  "locale": "ko-KR"
+ },
+ {
+  "name": "etusivu-cn",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/cn/",
+  "locale": "zh-CN"
+ },
+ {
+  "name": "opas-levi-ja",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/ja/snowmobile-safari-levi/",
+  "locale": "ja-JP"
+ },
+ {
+  "name": "kohteet-de",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/de/destinations/",
+  "locale": "de-DE"
+ }
+]
