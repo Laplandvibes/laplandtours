@@ -1,0 +1,32 @@
+name: Visitor test (does not publish)
+on:
+  push:
+    branches: [koe-dining-kavija]
+concurrency:
+  group: koe-dining-kavija
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  koe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        leveys: [valinnat, muut, kelluvat390, kelluvatleveat, linkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || echo "no cjk font"
+      - run: mkdir ../k && cp ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node koe.mjs "https://uusi-ilme.laplanddining.pages.dev" "https://laplanddining.com" "$GITHUB_WORKSPACE/ulos" ${{ matrix.leveys }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: l${{ matrix.leveys }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
