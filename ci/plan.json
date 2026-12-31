@@ -1,0 +1,99 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplanddining.com/fi/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "ravintolat",
+  "before": "https://laplanddining.com/fi/restaurants/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/restaurants/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "paikkakunnat",
+  "before": "https://laplanddining.com/fi/cities/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/cities/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "levi",
+  "before": "https://laplanddining.com/fi/city/levi/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/city/levi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kemi",
+  "before": "https://laplanddining.com/fi/city/kemi/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/city/kemi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "finedining",
+  "before": "https://laplanddining.com/fi/fine-dining/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/fine-dining/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kesa",
+  "before": "https://laplanddining.com/fi/midnight-sun-dining/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/midnight-sun-dining/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "historia",
+  "before": "https://laplanddining.com/fi/food-history/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/food-history/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "paikallinen",
+  "before": "https://laplanddining.com/fi/local-food/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/local-food/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "tietoa",
+  "before": "https://laplanddining.com/fi/about/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/about/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "uutiset",
+  "before": "https://laplanddining.com/fi/news/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/news/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "uutinen",
+  "before": "https://laplanddining.com/fi/news/gallis-rovaniemi-bon-bistro-levi/",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/fi/news/gallis-rovaniemi-bon-bistro-levi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/de/",
+  "locale": "de"
+ },
+ {
+  "name": "etusivu-ja",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/ja/",
+  "locale": "ja"
+ },
+ {
+  "name": "etusivu-cn",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/cn/",
+  "locale": "cn"
+ },
+ {
+  "name": "levi-ja",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/ja/city/levi/",
+  "locale": "ja"
+ },
+ {
+  "name": "rovaniemi-de",
+  "now": "https://uusi-ilme.laplanddining.pages.dev/de/city/rovaniemi/",
+  "locale": "de"
+ }
+]
