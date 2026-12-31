@@ -1,0 +1,23 @@
+name: Form test (does not publish, requests intercepted)
+on:
+  push:
+    branches: [koe-weddings-lomake]
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 60 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || true
+      - run: mkdir ../k && cp ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 > /dev/null && node koe.mjs https://uusi-ilme.laplandweddings.pages.dev "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tulos
+          path: ulos
+          retention-days: 2
