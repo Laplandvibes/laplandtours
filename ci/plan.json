@@ -1,0 +1,68 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandsnowmobile.com/fi/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "safarit",
+  "before": "https://laplandsnowmobile.com/fi/safaris/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/safaris/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "vuokraus",
+  "before": "https://laplandsnowmobile.com/fi/rentals/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/rentals/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kohteet",
+  "before": "https://laplandsnowmobile.com/fi/destinations/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/destinations/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "reitit",
+  "before": "https://laplandsnowmobile.com/fi/trails/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/trails/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "saannot",
+  "before": "https://laplandsnowmobile.com/fi/rules/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/rules/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kausi",
+  "before": "https://laplandsnowmobile.com/fi/season/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/season/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "varusteet",
+  "before": "https://laplandsnowmobile.com/fi/gear/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/gear/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "opas-levi",
+  "before": "https://laplandsnowmobile.com/fi/snowmobile-safari-levi/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/snowmobile-safari-levi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "ehdot",
+  "before": "https://laplandsnowmobile.com/fi/terms/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/terms/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "ei-loydy",
+  "before": "https://laplandsnowmobile.com/fi/tata-sivua-ei-ole/",
+  "now": "https://uusi-ilme.laplandsnowmobile.pages.dev/fi/tata-sivua-ei-ole/",
+  "locale": "fi-FI"
+ }
+]
