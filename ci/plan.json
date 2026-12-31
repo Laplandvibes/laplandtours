@@ -1,0 +1,98 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandbars.com/fi/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "baarit",
+  "before": "https://laplandbars.com/fi/bars/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/bars/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "rovaniemi",
+  "before": "https://laplandbars.com/fi/city/rovaniemi/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/city/rovaniemi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "ruka",
+  "before": "https://laplandbars.com/fi/city/ruka/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/city/ruka/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "jaabaarit",
+  "before": "https://laplandbars.com/fi/ice-bars/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/ice-bars/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "apresski",
+  "before": "https://laplandbars.com/fi/apres-ski/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/apres-ski/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "drinkit",
+  "before": "https://laplandbars.com/fi/cocktails/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/cocktails/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "panimot",
+  "before": "https://laplandbars.com/fi/craft-beer/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/craft-beer/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "juomakulttuuri",
+  "before": "https://laplandbars.com/fi/drinking-culture/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/drinking-culture/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "tietoa",
+  "before": "https://laplandbars.com/fi/about/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/about/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "evasteet",
+  "before": "https://laplandbars.com/fi/cookie-policy/",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/fi/cookie-policy/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/de/",
+  "locale": "de"
+ },
+ {
+  "name": "etusivu-ja",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/ja/",
+  "locale": "ja"
+ },
+ {
+  "name": "etusivu-en",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/",
+  "locale": "en"
+ },
+ {
+  "name": "etusivu-zh-CN",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/zh-CN/",
+  "locale": "zh-CN"
+ },
+ {
+  "name": "levi-ja",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/ja/city/levi/",
+  "locale": "ja"
+ },
+ {
+  "name": "panimot-de",
+  "now": "https://uusi-ilme.laplandbars.pages.dev/de/craft-beer/",
+  "locale": "de"
+ }
+]
