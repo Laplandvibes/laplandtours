@@ -1,0 +1,80 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandweddings.fi/fi/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/"
+ },
+ {
+  "name": "paikat",
+  "before": "https://laplandweddings.fi/fi/locations/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/locations/"
+ },
+ {
+  "name": "levi",
+  "before": "https://laplandweddings.fi/fi/locations/levi/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/locations/levi/"
+ },
+ {
+  "name": "tyypit",
+  "before": "https://laplandweddings.fi/fi/wedding-types/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/wedding-types/"
+ },
+ {
+  "name": "lumikappeli",
+  "before": "https://laplandweddings.fi/fi/wedding-types/snow-chapel/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/wedding-types/snow-chapel/"
+ },
+ {
+  "name": "hotellit",
+  "before": "https://laplandweddings.fi/fi/venues/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/venues/"
+ },
+ {
+  "name": "hotelli",
+  "before": "https://laplandweddings.fi/fi/venues/apukka-resort/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/venues/apukka-resort/"
+ },
+ {
+  "name": "kuvaajat",
+  "before": "https://laplandweddings.fi/fi/photographers/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/photographers/"
+ },
+ {
+  "name": "opas",
+  "before": "https://laplandweddings.fi/fi/practical-guide/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/practical-guide/"
+ },
+ {
+  "name": "hinnat",
+  "before": "https://laplandweddings.fi/fi/pricing/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/pricing/"
+ },
+ {
+  "name": "perinteet",
+  "before": "https://laplandweddings.fi/fi/traditions/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/traditions/"
+ },
+ {
+  "name": "yhteys",
+  "before": "https://laplandweddings.fi/fi/contact/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/contact/"
+ },
+ {
+  "name": "lista",
+  "before": "https://laplandweddings.fi/fi/checklist/dvv-foreign-couples/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/checklist/dvv-foreign-couples/"
+ },
+ {
+  "name": "tietosuoja",
+  "before": "https://laplandweddings.fi/fi/privacy/",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/fi/privacy/"
+ },
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/de/"
+ },
+ {
+  "name": "etusivu-ja",
+  "now": "https://uusi-ilme.laplandweddings.pages.dev/ja/"
+ }
+]
