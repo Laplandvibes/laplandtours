@@ -1,0 +1,22 @@
+[
+ {
+  "name": "etusivu",
+  "now": "https://laplandsnowmobile.com/fi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "opas-levi",
+  "now": "https://laplandsnowmobile.com/fi/snowmobile-safari-levi/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "safarit",
+  "now": "https://laplandsnowmobile.com/fi/safaris/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "kohteet",
+  "now": "https://laplandsnowmobile.com/fi/destinations/",
+  "locale": "fi-FI"
+ }
+]
