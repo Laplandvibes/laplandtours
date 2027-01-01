@@ -1,0 +1,23 @@
+name: Kavijan kokeet (ei julkaise)
+on:
+  push:
+    branches: [koe-katko-kids]
+concurrency:
+  group: koe-katko-kids
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  koe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        osa: ['en,fi,sv', 'de,es,fr', 'it,nl,br']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 > /dev/null && node katko-koe.mjs ${{ matrix.osa }}
