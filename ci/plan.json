@@ -1,0 +1,57 @@
+[
+ {
+  "name": "haaparanta-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/haaparanta/",
+  "locale": "de"
+ },
+ {
+  "name": "ika-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/age-guide/",
+  "locale": "de"
+ },
+ {
+  "name": "talvi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/winter-activities/",
+  "locale": "de"
+ },
+ {
+  "name": "kesa-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/summer-activities/",
+  "locale": "de"
+ },
+ {
+  "name": "ohjelmat-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/itineraries/",
+  "locale": "de"
+ },
+ {
+  "name": "tietoa-matkaan-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/practical-info/",
+  "locale": "de"
+ },
+ {
+  "name": "tietoa-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/about/",
+  "locale": "de"
+ },
+ {
+  "name": "tietosuoja-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/privacy/",
+  "locale": "de"
+ },
+ {
+  "name": "ehdot-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/terms/",
+  "locale": "de"
+ },
+ {
+  "name": "evasteet-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/cookie-policy/",
+  "locale": "de"
+ },
+ {
+  "name": "404-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/ei-tallaista-sivua/",
+  "locale": "de"
+ }
+]
