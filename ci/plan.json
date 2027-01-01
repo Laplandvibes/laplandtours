@@ -1,0 +1,44 @@
+[
+ {
+  "name": "etusivu-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/"
+ },
+ {
+  "name": "pukki-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/santa-claus/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/santa-claus/"
+ },
+ {
+  "name": "tekemiset-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/activities/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/activities/"
+ },
+ {
+  "name": "kohteet-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/destinations/"
+ },
+ {
+  "name": "rovaniemi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/rovaniemi/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/destinations/rovaniemi/"
+ },
+ {
+  "name": "levi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/levi/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/destinations/levi/"
+ },
+ {
+  "name": "ruka-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/ruka/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/destinations/ruka/"
+ }
+]
