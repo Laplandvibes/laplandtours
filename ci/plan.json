@@ -1,0 +1,62 @@
+[
+ {
+  "name": "etusivu-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/",
+  "locale": "fi"
+ },
+ {
+  "name": "tekemiset-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "levi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/levi/",
+  "locale": "fi"
+ },
+ {
+  "name": "haaparanta-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/haaparanta/",
+  "locale": "fi"
+ },
+ {
+  "name": "ika-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/age-guide/",
+  "locale": "fi"
+ },
+ {
+  "name": "talvi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/winter-activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/",
+  "locale": "de"
+ },
+ {
+  "name": "tekemiset-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/activities/",
+  "locale": "de"
+ },
+ {
+  "name": "levi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/levi/",
+  "locale": "de"
+ },
+ {
+  "name": "haaparanta-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/haaparanta/",
+  "locale": "de"
+ },
+ {
+  "name": "ika-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/age-guide/",
+  "locale": "de"
+ },
+ {
+  "name": "talvi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/winter-activities/",
+  "locale": "de"
+ }
+]
