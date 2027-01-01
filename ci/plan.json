@@ -1,0 +1,52 @@
+[
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/",
+  "locale": "de"
+ },
+ {
+  "name": "pukki-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/santa-claus/",
+  "locale": "de"
+ },
+ {
+  "name": "tekemiset-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/activities/",
+  "locale": "de"
+ },
+ {
+  "name": "kohteet-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/",
+  "locale": "de"
+ },
+ {
+  "name": "rovaniemi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/rovaniemi/",
+  "locale": "de"
+ },
+ {
+  "name": "levi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/levi/",
+  "locale": "de"
+ },
+ {
+  "name": "ruka-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/ruka/",
+  "locale": "de"
+ },
+ {
+  "name": "kemi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/kemi/",
+  "locale": "de"
+ },
+ {
+  "name": "oulu-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/oulu/",
+  "locale": "de"
+ },
+ {
+  "name": "tornio-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/tornio/",
+  "locale": "de"
+ }
+]
