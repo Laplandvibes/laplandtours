@@ -1,0 +1,44 @@
+[
+ {
+  "name": "ohjelmat-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/itineraries/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/itineraries/"
+ },
+ {
+  "name": "tietoa-matkaan-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/practical-info/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/practical-info/"
+ },
+ {
+  "name": "tietoa-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/about/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/about/"
+ },
+ {
+  "name": "tietosuoja-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/privacy/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/privacy/"
+ },
+ {
+  "name": "ehdot-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/terms/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/terms/"
+ },
+ {
+  "name": "evasteet-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/cookie-policy/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/cookie-policy/"
+ },
+ {
+  "name": "404-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/ei-tallaista-sivua/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/ei-tallaista-sivua/"
+ }
+]
