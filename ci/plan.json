@@ -1,0 +1,152 @@
+[
+ {
+  "name": "etusivu-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/",
+  "locale": "fi"
+ },
+ {
+  "name": "pukki-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/santa-claus/",
+  "locale": "fi"
+ },
+ {
+  "name": "tekemiset-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "levi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/levi/",
+  "locale": "fi"
+ },
+ {
+  "name": "haaparanta-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/haaparanta/",
+  "locale": "fi"
+ },
+ {
+  "name": "ika-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/age-guide/",
+  "locale": "fi"
+ },
+ {
+  "name": "talvi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/winter-activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "kesa-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/summer-activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "ohjelmat-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/itineraries/",
+  "locale": "fi"
+ },
+ {
+  "name": "ehdot-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/terms/",
+  "locale": "fi"
+ },
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/",
+  "locale": "de"
+ },
+ {
+  "name": "pukki-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/santa-claus/",
+  "locale": "de"
+ },
+ {
+  "name": "tekemiset-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/activities/",
+  "locale": "de"
+ },
+ {
+  "name": "levi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/levi/",
+  "locale": "de"
+ },
+ {
+  "name": "haaparanta-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/haaparanta/",
+  "locale": "de"
+ },
+ {
+  "name": "ika-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/age-guide/",
+  "locale": "de"
+ },
+ {
+  "name": "talvi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/winter-activities/",
+  "locale": "de"
+ },
+ {
+  "name": "kesa-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/summer-activities/",
+  "locale": "de"
+ },
+ {
+  "name": "ohjelmat-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/itineraries/",
+  "locale": "de"
+ },
+ {
+  "name": "ehdot-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/terms/",
+  "locale": "de"
+ },
+ {
+  "name": "etusivu-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/",
+  "locale": "ja"
+ },
+ {
+  "name": "pukki-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/santa-claus/",
+  "locale": "ja"
+ },
+ {
+  "name": "tekemiset-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/activities/",
+  "locale": "ja"
+ },
+ {
+  "name": "levi-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/destinations/levi/",
+  "locale": "ja"
+ },
+ {
+  "name": "haaparanta-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/destinations/haaparanta/",
+  "locale": "ja"
+ },
+ {
+  "name": "ika-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/age-guide/",
+  "locale": "ja"
+ },
+ {
+  "name": "talvi-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/winter-activities/",
+  "locale": "ja"
+ },
+ {
+  "name": "kesa-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/summer-activities/",
+  "locale": "ja"
+ },
+ {
+  "name": "ohjelmat-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/itineraries/",
+  "locale": "ja"
+ },
+ {
+  "name": "ehdot-ja",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/ja/terms/",
+  "locale": "ja"
+ }
+]
