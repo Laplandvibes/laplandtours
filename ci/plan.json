@@ -1,0 +1,46 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandcarrental.com/fi/"
+ },
+ {
+  "name": "vuokraamot",
+  "before": "https://laplandcarrental.com/fi/rental-companies/"
+ },
+ {
+  "name": "talviajo",
+  "before": "https://laplandcarrental.com/fi/winter-driving/"
+ },
+ {
+  "name": "reitit",
+  "before": "https://laplandcarrental.com/fi/routes/"
+ },
+ {
+  "name": "lentoasemat",
+  "before": "https://laplandcarrental.com/fi/airport-pickups/"
+ },
+ {
+  "name": "rovaniemi",
+  "before": "https://laplandcarrental.com/fi/airport-pickups/rovaniemi/"
+ },
+ {
+  "name": "vinkit",
+  "before": "https://laplandcarrental.com/fi/tips-faq/"
+ },
+ {
+  "name": "apua",
+  "before": "https://laplandcarrental.com/fi/car-help/"
+ },
+ {
+  "name": "blogi",
+  "before": "https://laplandcarrental.com/fi/blog/"
+ },
+ {
+  "name": "juttu",
+  "before": "https://laplandcarrental.com/fi/blog/best-time-rent-car-lapland/"
+ },
+ {
+  "name": "tietosuoja",
+  "before": "https://laplandcarrental.com/fi/privacy/"
+ }
+]
