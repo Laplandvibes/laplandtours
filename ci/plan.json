@@ -1,0 +1,112 @@
+[
+ {
+  "name": "etusivu-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/",
+  "locale": "fi"
+ },
+ {
+  "name": "tekemiset-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "kohteet-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/",
+  "locale": "fi"
+ },
+ {
+  "name": "levi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/levi/",
+  "locale": "fi"
+ },
+ {
+  "name": "ruka-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/ruka/",
+  "locale": "fi"
+ },
+ {
+  "name": "kemi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/kemi/",
+  "locale": "fi"
+ },
+ {
+  "name": "tornio-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/tornio/",
+  "locale": "fi"
+ },
+ {
+  "name": "haaparanta-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/haaparanta/",
+  "locale": "fi"
+ },
+ {
+  "name": "ika-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/age-guide/",
+  "locale": "fi"
+ },
+ {
+  "name": "talvi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/winter-activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "tietoa-matkaan-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/practical-info/",
+  "locale": "fi"
+ },
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/",
+  "locale": "de"
+ },
+ {
+  "name": "tekemiset-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/activities/",
+  "locale": "de"
+ },
+ {
+  "name": "kohteet-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/",
+  "locale": "de"
+ },
+ {
+  "name": "levi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/levi/",
+  "locale": "de"
+ },
+ {
+  "name": "ruka-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/ruka/",
+  "locale": "de"
+ },
+ {
+  "name": "kemi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/kemi/",
+  "locale": "de"
+ },
+ {
+  "name": "tornio-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/tornio/",
+  "locale": "de"
+ },
+ {
+  "name": "haaparanta-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/destinations/haaparanta/",
+  "locale": "de"
+ },
+ {
+  "name": "ika-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/age-guide/",
+  "locale": "de"
+ },
+ {
+  "name": "talvi-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/winter-activities/",
+  "locale": "de"
+ },
+ {
+  "name": "tietoa-matkaan-de",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/de/practical-info/",
+  "locale": "de"
+ }
+]
