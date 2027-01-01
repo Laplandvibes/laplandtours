@@ -1,0 +1,107 @@
+[
+ {
+  "name": "etusivu-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/",
+  "locale": "fi"
+ },
+ {
+  "name": "pukki-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/santa-claus/",
+  "locale": "fi"
+ },
+ {
+  "name": "tekemiset-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "kohteet-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/",
+  "locale": "fi"
+ },
+ {
+  "name": "rovaniemi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/rovaniemi/",
+  "locale": "fi"
+ },
+ {
+  "name": "levi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/levi/",
+  "locale": "fi"
+ },
+ {
+  "name": "ruka-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/ruka/",
+  "locale": "fi"
+ },
+ {
+  "name": "kemi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/kemi/",
+  "locale": "fi"
+ },
+ {
+  "name": "oulu-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/oulu/",
+  "locale": "fi"
+ },
+ {
+  "name": "tornio-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/tornio/",
+  "locale": "fi"
+ },
+ {
+  "name": "haaparanta-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/haaparanta/",
+  "locale": "fi"
+ },
+ {
+  "name": "ika-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/age-guide/",
+  "locale": "fi"
+ },
+ {
+  "name": "talvi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/winter-activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "kesa-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/summer-activities/",
+  "locale": "fi"
+ },
+ {
+  "name": "ohjelmat-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/itineraries/",
+  "locale": "fi"
+ },
+ {
+  "name": "tietoa-matkaan-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/practical-info/",
+  "locale": "fi"
+ },
+ {
+  "name": "tietoa-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/about/",
+  "locale": "fi"
+ },
+ {
+  "name": "tietosuoja-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/privacy/",
+  "locale": "fi"
+ },
+ {
+  "name": "ehdot-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/terms/",
+  "locale": "fi"
+ },
+ {
+  "name": "evasteet-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/cookie-policy/",
+  "locale": "fi"
+ },
+ {
+  "name": "404-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/ei-tallaista-sivua/",
+  "locale": "fi"
+ }
+]
