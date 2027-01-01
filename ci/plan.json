@@ -1,0 +1,44 @@
+[
+ {
+  "name": "kemi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/kemi/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/destinations/kemi/"
+ },
+ {
+  "name": "oulu-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/oulu/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/destinations/oulu/"
+ },
+ {
+  "name": "tornio-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/tornio/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/destinations/tornio/"
+ },
+ {
+  "name": "haaparanta-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/destinations/haaparanta/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/destinations/haaparanta/"
+ },
+ {
+  "name": "ika-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/age-guide/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/age-guide/"
+ },
+ {
+  "name": "talvi-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/winter-activities/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/winter-activities/"
+ },
+ {
+  "name": "kesa-fi",
+  "now": "https://uusi-ilme.laplandkids.pages.dev/fi/summer-activities/",
+  "locale": "fi",
+  "before": "https://laplandkids.com/fi/summer-activities/"
+ }
+]
