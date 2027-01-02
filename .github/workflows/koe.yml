@@ -1,0 +1,27 @@
+name: Visitor tests (does not publish)
+on:
+  push:
+    branches: [koe-kavija-wellness]
+permissions:
+  contents: read
+jobs:
+  koe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        osa: [kielet, tieto, puhelin]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || echo nocjk
+      - run: mkdir ../k && cp ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 > /dev/null && node koe.mjs ${{ matrix.osa }} && cp -r ../ulos "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: koe-${{ matrix.osa }}
+          path: ulos
+          retention-days: 3
